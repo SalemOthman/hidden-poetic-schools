@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model cache (large files)
+models/
+*.bin
+*.pt
+*.safetensors
+
+# Logs (keep reports, skip verbose logs)
+output/reports/*_log.txt
+
+# Temporary
+*.tmp
+*.bak
